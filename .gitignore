@@ -1,0 +1,15 @@
+# Visual Studio junk
+.vs/
+x64/
+Debug/
+Release/
+
+# Compiled files
+*.exe
+*.pdb
+*.ilk
+*.obj
+
+# User-specific
+*.user
+*.suo
