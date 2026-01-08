@@ -1,0 +1,2 @@
+﻿  reverseArray.cpp
+LINK : fatal error LNK1168: cannot open C:\Coding\DSA 2026\reverseArray\x64\Debug\reverseArray.exe for writing

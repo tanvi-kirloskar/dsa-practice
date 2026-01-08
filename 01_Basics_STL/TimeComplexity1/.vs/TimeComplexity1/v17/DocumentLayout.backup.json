@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Coding\\DSA 2026\\TimeComplexity1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C0BEF163-2C11-48F7-ADBA-38C66FA29F9D}|TimeComplexity1\\TimeComplexity1.vcxproj|C:\\Coding\\DSA 2026\\TimeComplexity1\\TimeComplexity1\\TimeComplexity1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C0BEF163-2C11-48F7-ADBA-38C66FA29F9D}|TimeComplexity1\\TimeComplexity1.vcxproj|solutionrelative:TimeComplexity1\\TimeComplexity1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TimeComplexity1.cpp",
+              "DocumentMoniker": "C:\\Coding\\DSA 2026\\TimeComplexity1\\TimeComplexity1\\TimeComplexity1.cpp",
+              "RelativeDocumentMoniker": "TimeComplexity1\\TimeComplexity1.cpp",
+              "ToolTip": "C:\\Coding\\DSA 2026\\TimeComplexity1\\TimeComplexity1\\TimeComplexity1.cpp",
+              "RelativeToolTip": "TimeComplexity1\\TimeComplexity1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-02T06:45:45.052Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

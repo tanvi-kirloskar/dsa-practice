@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Coding\\DSA 2026\\ReverseArray2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5255C15C-3183-4935-B450-2CBBBC5471BB}|ReverseArray2\\ReverseArray2.vcxproj|C:\\Coding\\DSA 2026\\ReverseArray2\\ReverseArray2\\ReverseArray2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5255C15C-3183-4935-B450-2CBBBC5471BB}|ReverseArray2\\ReverseArray2.vcxproj|solutionrelative:ReverseArray2\\ReverseArray2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ReverseArray2.cpp",
+              "DocumentMoniker": "C:\\Coding\\DSA 2026\\ReverseArray2\\ReverseArray2\\ReverseArray2.cpp",
+              "RelativeDocumentMoniker": "ReverseArray2\\ReverseArray2.cpp",
+              "ToolTip": "C:\\Coding\\DSA 2026\\ReverseArray2\\ReverseArray2\\ReverseArray2.cpp",
+              "RelativeToolTip": "ReverseArray2\\ReverseArray2.cpp",
+              "ViewState": "AgIAAA0AAAAA7yW0OXMDwBMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-03T12:52:51.079Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
